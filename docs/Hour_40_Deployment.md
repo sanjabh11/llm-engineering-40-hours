@@ -1,0 +1,1 @@
+# Hour 40: The Aligned 7B God — Deployment & Certification

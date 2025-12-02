@@ -1,0 +1,1 @@
+# Hour 10: Self-Attention from Absolute Scratch (NumPy only)
